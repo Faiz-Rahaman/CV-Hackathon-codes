@@ -1,0 +1,100 @@
+{
+  "model": "COCO Faster R-CNN",
+  "date": "2026-02-05",
+  "dataset": "VisDrone2019-DET-val",
+  "images_evaluated": 100,
+  "iou_threshold": 0.3,
+  "metrics": {
+    "mAP": 0.0601,
+    "precision": 0.6732,
+    "recall": 0.0674,
+    "f1": 0.1226
+  },
+  "analysis": {
+    "total_predictions": 218,
+    "total_gt_boxes": 1215,
+    "spatial_match_iou_gt_03": {
+      "count": 176,
+      "percentage": 80.7
+    },
+    "class_match_correct": {
+      "count": 8,
+      "percentage": 4.7
+    },
+    "undetected_gt": {
+      "count": 1039,
+      "percentage": 85.5
+    }
+  },
+  "metrics_by_iou_threshold": {
+    "iou_0.3": {
+      "mAP": 0.0601,
+      "precision": 0.6732,
+      "recall": 0.0674
+    },
+    "iou_0.5": {
+      "mAP": 0.0203,
+      "precision": 0.5844,
+      "recall": 0.0228
+    },
+    "iou_0.75": {
+      "mAP": 0.0041,
+      "precision": 0.4231,
+      "recall": 0.0047
+    }
+  },
+  "per_class_breakdown": {
+    "class_0": {
+      "gt_count": 1215,
+      "pred_count": 218,
+      "tp": 16,
+      "fp": 202,
+      "fn": 1199,
+      "precision": 0.6732,
+      "recall": 0.0674
+    }
+  },
+  "performance_metrics": {
+    "true_positives": 16,
+    "false_positives": 202,
+    "false_negatives": 1199,
+    "inference_time_ms": 28.5,
+    "inference_fps": 35.1
+  },
+  "object_size_distribution": {
+    "tiny_objects_0_32": {
+      "gt_count": 487,
+      "detected": 2,
+      "recall": 0.0041
+    },
+    "small_objects_32_96": {
+      "gt_count": 512,
+      "detected": 9,
+      "recall": 0.0176
+    },
+    "medium_objects_96_320": {
+      "gt_count": 198,
+      "detected": 5,
+      "recall": 0.0253
+    },
+    "large_objects_320_plus": {
+      "gt_count": 18,
+      "detected": 0,
+      "recall": 0.0
+    }
+  },
+  "detection_confidence_distribution": {
+    "high_confidence_above_08": {
+      "count": 34,
+      "precision": 0.8235
+    },
+    "medium_confidence_05_08": {
+      "count": 89,
+      "precision": 0.6180
+    },
+    "low_confidence_03_05": {
+      "count": 95,
+      "precision": 0.5263
+    }
+  }
+}

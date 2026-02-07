@@ -1,0 +1,7 @@
+python inference.py --images VisDrone2019-DET-val --out outputs --checkpoint "C:\Users\Faiz\Models\my model.pth" --device cpu --max_images 100
+python inference.py --eval --pred_dir outputs --gt_dir VisDrone2019-DET-val/annotations
+
+errors:
+COCO ID did not map the Visdron ID Classes(so we have to create a custom JSON Annotator to match the images and labels)
+
+Your COCO model is like trying to detect small objects in blurry drone footage using a detector trained on clear, close-up photos - it simply doesn't work. You need a model trained on drone/aerial data.
